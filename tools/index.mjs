@@ -834,7 +834,9 @@ var DRIVABLE = /* @__PURE__ */ new Set([
 	9,
 	10,
 	11,
-	12
+	12,
+	13,
+	14
 ]);
 /** The structure of a track: AI line, grid, gates and pits. Fast enough to run after every edit. */
 function trackIssues(track) {
